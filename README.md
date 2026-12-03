@@ -81,6 +81,7 @@ Ok, maybe there's a more efficient way to do it. Here how I go :
 
 | **Version** | **Date** | **Changes** | **Completion** (land+wasteland) |
 |---|---|---|---|
+| 0.2.31 | 2026-12-03 | **Provinces:** _Niger, Guinea_.<br>**Cities:** _Niger, Guinea_.<br>Continued corrections on provinces common-vertices errors: 9/n. | 2245/3359 |
 | 0.2.30b | 2026-11-29 | **Provinces:** _Sahel_.<br>Continued corrections on provinces common-vertices errors: 8/n. | 2120/3359 |
 | 0.2.30a | 2026-11-28 | **Cities:** _Sahel_.<br>Continued corrections on provinces common-vertices errors: 7/n. | 2074/3359 |
 | 0.2.29 | 2026-11-21 | **Provinces:** _Horn of Africa_.<br>**Cities:** _Horn of Africa_.<br>Continued corrections on provinces common-vertices errors: 6/n. | 2074/3359 |
